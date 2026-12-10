@@ -1,0 +1,1279 @@
+{
+ "note": "2026-10-07: IA de hoy (sin ninguna mejora), 2000 combates por celda en líderes y Liga y 800 en entrenadores. Referencia de las bandas aprobadas el 2026-10-07 (tests/sim/ai-bands.ts); se rehace con npm run sim:ia-referencia.",
+ "zona": [
+  {
+   "role": "entrenador",
+   "zone": "pradera",
+   "T": 6,
+   "n": 800,
+   "wins": 800,
+   "rate": 100,
+   "rivalLevel": 4.9,
+   "turns": 9.9
+  },
+  {
+   "role": "entrenador",
+   "zone": "trigal",
+   "T": 7,
+   "n": 800,
+   "wins": 797,
+   "rate": 99.6,
+   "rivalLevel": 5.9,
+   "turns": 9.8
+  },
+  {
+   "role": "entrenador",
+   "zone": "bosque",
+   "T": 8,
+   "n": 800,
+   "wins": 799,
+   "rate": 99.9,
+   "rivalLevel": 6.9,
+   "turns": 6.4
+  },
+  {
+   "role": "entrenador",
+   "zone": "ribera",
+   "T": 9,
+   "n": 800,
+   "wins": 798,
+   "rate": 99.8,
+   "rivalLevel": 7.7,
+   "turns": 6.5
+  },
+  {
+   "role": "entrenador",
+   "zone": "cueva",
+   "T": 11,
+   "n": 800,
+   "wins": 796,
+   "rate": 99.5,
+   "rivalLevel": 9.4,
+   "turns": 5.9
+  },
+  {
+   "role": "entrenador",
+   "zone": "tunel",
+   "T": 13,
+   "n": 800,
+   "wins": 795,
+   "rate": 99.4,
+   "rivalLevel": 11.2,
+   "turns": 5.7
+  },
+  {
+   "role": "entrenador",
+   "zone": "mansion",
+   "T": 15,
+   "n": 800,
+   "wins": 785,
+   "rate": 98.1,
+   "rivalLevel": 13.3,
+   "turns": 7.1
+  },
+  {
+   "role": "entrenador",
+   "zone": "cementerio",
+   "T": 16,
+   "n": 800,
+   "wins": 794,
+   "rate": 99.3,
+   "rivalLevel": 14.3,
+   "turns": 6.8
+  },
+  {
+   "role": "entrenador",
+   "zone": "mar",
+   "T": 18,
+   "n": 800,
+   "wins": 799,
+   "rate": 99.9,
+   "rivalLevel": 16.2,
+   "turns": 6.3
+  },
+  {
+   "role": "entrenador",
+   "zone": "costa",
+   "T": 20,
+   "n": 800,
+   "wins": 789,
+   "rate": 98.6,
+   "rivalLevel": 18.5,
+   "turns": 6.2
+  },
+  {
+   "role": "entrenador",
+   "zone": "volcan",
+   "T": 23,
+   "n": 800,
+   "wins": 790,
+   "rate": 98.8,
+   "rivalLevel": 21,
+   "turns": 6.4
+  },
+  {
+   "role": "entrenador",
+   "zone": "paso",
+   "T": 27,
+   "n": 800,
+   "wins": 781,
+   "rate": 97.6,
+   "rivalLevel": 25.3,
+   "turns": 6.7
+  },
+  {
+   "role": "entrenador",
+   "zone": "cumbre",
+   "T": 30,
+   "n": 800,
+   "wins": 787,
+   "rate": 98.4,
+   "rivalLevel": 28.6,
+   "turns": 5.5
+  },
+  {
+   "role": "entrenador",
+   "zone": "estepa",
+   "T": 32,
+   "n": 800,
+   "wins": 796,
+   "rate": 99.5,
+   "rivalLevel": 30.1,
+   "turns": 6.2
+  },
+  {
+   "role": "entrenador",
+   "zone": "desierto",
+   "T": 33,
+   "n": 800,
+   "wins": 776,
+   "rate": 97,
+   "rivalLevel": 32.7,
+   "turns": 6.8
+  },
+  {
+   "role": "entrenador",
+   "zone": "oasis",
+   "T": 35,
+   "n": 800,
+   "wins": 792,
+   "rate": 99,
+   "rivalLevel": 33.4,
+   "turns": 5.9
+  },
+  {
+   "role": "entrenador",
+   "zone": "pantano",
+   "T": 36,
+   "n": 800,
+   "wins": 795,
+   "rate": 99.4,
+   "rivalLevel": 35.1,
+   "turns": 6.4
+  },
+  {
+   "role": "entrenador",
+   "zone": "via",
+   "T": 38,
+   "n": 800,
+   "wins": 795,
+   "rate": 99.4,
+   "rivalLevel": 36.2,
+   "turns": 5.4
+  },
+  {
+   "role": "entrenador",
+   "zone": "central",
+   "T": 40,
+   "n": 800,
+   "wins": 797,
+   "rate": 99.6,
+   "rivalLevel": 38.2,
+   "turns": 6.1
+  },
+  {
+   "role": "entrenador",
+   "zone": "luciernagas",
+   "T": 42,
+   "n": 800,
+   "wins": 798,
+   "rate": 99.8,
+   "rivalLevel": 39.9,
+   "turns": 5.1
+  },
+  {
+   "role": "entrenador",
+   "zone": "jardin",
+   "T": 43,
+   "n": 800,
+   "wins": 799,
+   "rate": 99.9,
+   "rivalLevel": 40.9,
+   "turns": 5.4
+  },
+  {
+   "role": "entrenador",
+   "zone": "calzada",
+   "T": 45,
+   "n": 800,
+   "wins": 799,
+   "rate": 99.9,
+   "rivalLevel": 43.2,
+   "turns": 5.1
+  },
+  {
+   "role": "entrenador",
+   "zone": "coliseo",
+   "T": 47,
+   "n": 800,
+   "wins": 798,
+   "rate": 99.8,
+   "rivalLevel": 44.9,
+   "turns": 4.8
+  },
+  {
+   "role": "entrenador",
+   "zone": "mirador",
+   "T": 49,
+   "n": 800,
+   "wins": 796,
+   "rate": 99.5,
+   "rivalLevel": 47.3,
+   "turns": 5.5
+  },
+  {
+   "role": "entrenador",
+   "zone": "cielo",
+   "T": 50,
+   "n": 800,
+   "wins": 790,
+   "rate": 98.8,
+   "rivalLevel": 48.7,
+   "turns": 5.2
+  },
+  {
+   "role": "entrenador",
+   "zone": "orilla",
+   "T": 52,
+   "n": 800,
+   "wins": 800,
+   "rate": 100,
+   "rivalLevel": 49.9,
+   "turns": 6.3
+  },
+  {
+   "role": "entrenador",
+   "zone": "abismo",
+   "T": 54,
+   "n": 800,
+   "wins": 798,
+   "rate": 99.8,
+   "rivalLevel": 51.8,
+   "turns": 6.6
+  },
+  {
+   "role": "lider",
+   "zone": "pradera",
+   "T": 11,
+   "n": 2000,
+   "wins": 1773,
+   "rate": 88.7,
+   "rivalLevel": 12.7,
+   "turns": 12.8
+  },
+  {
+   "role": "lider",
+   "zone": "bosque",
+   "T": 14,
+   "n": 2000,
+   "wins": 840,
+   "rate": 42,
+   "rivalLevel": 15.8,
+   "turns": 16.9
+  },
+  {
+   "role": "lider",
+   "zone": "cueva",
+   "T": 18,
+   "n": 2000,
+   "wins": 1127,
+   "rate": 56.4,
+   "rivalLevel": 19.8,
+   "turns": 18.5
+  },
+  {
+   "role": "lider",
+   "zone": "mansion",
+   "T": 22,
+   "n": 2000,
+   "wins": 267,
+   "rate": 13.4,
+   "rivalLevel": 23,
+   "turns": 23.1
+  },
+  {
+   "role": "lider",
+   "zone": "mar",
+   "T": 26,
+   "n": 2000,
+   "wins": 86,
+   "rate": 4.3,
+   "rivalLevel": 27.2,
+   "turns": 18.3
+  },
+  {
+   "role": "lider",
+   "zone": "volcan",
+   "T": 31,
+   "n": 2000,
+   "wins": 761,
+   "rate": 38.1,
+   "rivalLevel": 32,
+   "turns": 16.2
+  },
+  {
+   "role": "lider",
+   "zone": "cumbre",
+   "T": 36,
+   "n": 2000,
+   "wins": 1860,
+   "rate": 93,
+   "rivalLevel": 37.5,
+   "turns": 15.7
+  },
+  {
+   "role": "lider",
+   "zone": "desierto",
+   "T": 43,
+   "n": 2000,
+   "wins": 1177,
+   "rate": 58.9,
+   "rivalLevel": 44,
+   "turns": 16.1
+  },
+  {
+   "role": "lider",
+   "zone": "pantano",
+   "T": 46,
+   "n": 2000,
+   "wins": 723,
+   "rate": 36.2,
+   "rivalLevel": 47.3,
+   "turns": 20.3
+  },
+  {
+   "role": "lider",
+   "zone": "central",
+   "T": 49,
+   "n": 2000,
+   "wins": 1012,
+   "rate": 50.6,
+   "rivalLevel": 50.3,
+   "turns": 15
+  },
+  {
+   "role": "lider",
+   "zone": "jardin",
+   "T": 51,
+   "n": 2000,
+   "wins": 857,
+   "rate": 42.9,
+   "rivalLevel": 52.3,
+   "turns": 18.9
+  },
+  {
+   "role": "lider",
+   "zone": "coliseo",
+   "T": 54,
+   "n": 2000,
+   "wins": 1356,
+   "rate": 67.8,
+   "rivalLevel": 55.3,
+   "turns": 14.8
+  },
+  {
+   "role": "lider",
+   "zone": "cielo",
+   "T": 57,
+   "n": 2000,
+   "wins": 836,
+   "rate": 41.8,
+   "rivalLevel": 58.3,
+   "turns": 16.2
+  },
+  {
+   "role": "lider",
+   "zone": "abismo",
+   "T": 58,
+   "n": 2000,
+   "wins": 1483,
+   "rate": 74.2,
+   "rivalLevel": 59,
+   "turns": 19.3
+  },
+  {
+   "role": "lider",
+   "zone": "isla",
+   "T": 48,
+   "n": 2000,
+   "wins": 700,
+   "rate": 35,
+   "rivalLevel": 49.7,
+   "turns": 16.6
+  },
+  {
+   "role": "liga",
+   "zone": "selene",
+   "T": 54,
+   "n": 2000,
+   "wins": 683,
+   "rate": 34.2,
+   "rivalLevel": 53.7,
+   "turns": 22.2
+  },
+  {
+   "role": "liga",
+   "zone": "brunilda",
+   "T": 55,
+   "n": 2000,
+   "wins": 1070,
+   "rate": 53.5,
+   "rivalLevel": 54.7,
+   "turns": 16.7
+  },
+  {
+   "role": "liga",
+   "zone": "ambar",
+   "T": 56,
+   "n": 2000,
+   "wins": 988,
+   "rate": 49.4,
+   "rivalLevel": 55.7,
+   "turns": 17
+  },
+  {
+   "role": "liga",
+   "zone": "eolo",
+   "T": 57,
+   "n": 2000,
+   "wins": 974,
+   "rate": 48.7,
+   "rivalLevel": 56.7,
+   "turns": 20.4
+  },
+  {
+   "role": "liga",
+   "zone": "zenit",
+   "T": 58,
+   "n": 2000,
+   "wins": 570,
+   "rate": 28.5,
+   "rivalLevel": 57.5,
+   "turns": 17.3
+  }
+ ],
+ "ahead": [
+  {
+   "role": "lider",
+   "zone": "pradera",
+   "T": 21,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 18.7,
+   "turns": 7.9
+  },
+  {
+   "role": "lider",
+   "zone": "bosque",
+   "T": 24,
+   "n": 2000,
+   "wins": 1873,
+   "rate": 93.7,
+   "rivalLevel": 21.8,
+   "turns": 12.4
+  },
+  {
+   "role": "lider",
+   "zone": "cueva",
+   "T": 28,
+   "n": 2000,
+   "wins": 1893,
+   "rate": 94.7,
+   "rivalLevel": 26.8,
+   "turns": 14.7
+  },
+  {
+   "role": "lider",
+   "zone": "mansion",
+   "T": 32,
+   "n": 2000,
+   "wins": 1902,
+   "rate": 95.1,
+   "rivalLevel": 30,
+   "turns": 14
+  },
+  {
+   "role": "lider",
+   "zone": "mar",
+   "T": 36,
+   "n": 2000,
+   "wins": 1759,
+   "rate": 88,
+   "rivalLevel": 34.2,
+   "turns": 15
+  },
+  {
+   "role": "lider",
+   "zone": "volcan",
+   "T": 41,
+   "n": 2000,
+   "wins": 1916,
+   "rate": 95.8,
+   "rivalLevel": 40,
+   "turns": 11.6
+  },
+  {
+   "role": "lider",
+   "zone": "cumbre",
+   "T": 46,
+   "n": 2000,
+   "wins": 1983,
+   "rate": 99.2,
+   "rivalLevel": 45.5,
+   "turns": 14.2
+  },
+  {
+   "role": "lider",
+   "zone": "desierto",
+   "T": 53,
+   "n": 2000,
+   "wins": 1766,
+   "rate": 88.3,
+   "rivalLevel": 52,
+   "turns": 14.4
+  },
+  {
+   "role": "lider",
+   "zone": "pantano",
+   "T": 56,
+   "n": 2000,
+   "wins": 1287,
+   "rate": 64.4,
+   "rivalLevel": 56.3,
+   "turns": 17.8
+  },
+  {
+   "role": "lider",
+   "zone": "central",
+   "T": 59,
+   "n": 2000,
+   "wins": 1344,
+   "rate": 67.2,
+   "rivalLevel": 59,
+   "turns": 14.8
+  },
+  {
+   "role": "lider",
+   "zone": "jardin",
+   "T": 61,
+   "n": 2000,
+   "wins": 1254,
+   "rate": 62.7,
+   "rivalLevel": 61,
+   "turns": 19.3
+  },
+  {
+   "role": "lider",
+   "zone": "coliseo",
+   "T": 64,
+   "n": 2000,
+   "wins": 1712,
+   "rate": 85.6,
+   "rivalLevel": 64,
+   "turns": 14
+  },
+  {
+   "role": "lider",
+   "zone": "cielo",
+   "T": 67,
+   "n": 2000,
+   "wins": 811,
+   "rate": 40.6,
+   "rivalLevel": 67.3,
+   "turns": 15.2
+  },
+  {
+   "role": "lider",
+   "zone": "abismo",
+   "T": 68,
+   "n": 2000,
+   "wins": 1431,
+   "rate": 71.6,
+   "rivalLevel": 69,
+   "turns": 18.9
+  },
+  {
+   "role": "lider",
+   "zone": "isla",
+   "T": 58,
+   "n": 2000,
+   "wins": 1270,
+   "rate": 63.5,
+   "rivalLevel": 58,
+   "turns": 16
+  },
+  {
+   "role": "liga",
+   "zone": "selene",
+   "T": 64,
+   "n": 2000,
+   "wins": 869,
+   "rate": 43.5,
+   "rivalLevel": 63.5,
+   "turns": 20.2
+  },
+  {
+   "role": "liga",
+   "zone": "brunilda",
+   "T": 65,
+   "n": 2000,
+   "wins": 1148,
+   "rate": 57.4,
+   "rivalLevel": 64.5,
+   "turns": 16.3
+  },
+  {
+   "role": "liga",
+   "zone": "ambar",
+   "T": 66,
+   "n": 2000,
+   "wins": 916,
+   "rate": 45.8,
+   "rivalLevel": 65.5,
+   "turns": 16.7
+  },
+  {
+   "role": "liga",
+   "zone": "eolo",
+   "T": 67,
+   "n": 2000,
+   "wins": 990,
+   "rate": 49.5,
+   "rivalLevel": 66.5,
+   "turns": 20.2
+  },
+  {
+   "role": "liga",
+   "zone": "zenit",
+   "T": 68,
+   "n": 2000,
+   "wins": 442,
+   "rate": 22.1,
+   "rivalLevel": 68.3,
+   "turns": 17.7
+  }
+ ],
+ "alto": [
+  {
+   "role": "lider",
+   "zone": "pradera",
+   "T": 60,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 28.7,
+   "turns": 3.4
+  },
+  {
+   "role": "lider",
+   "zone": "pradera",
+   "T": 75,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 32.7,
+   "turns": 3.4
+  },
+  {
+   "role": "lider",
+   "zone": "pradera",
+   "T": 95,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 37.7,
+   "turns": 3.4
+  },
+  {
+   "role": "lider",
+   "zone": "bosque",
+   "T": 60,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 33.8,
+   "turns": 4.9
+  },
+  {
+   "role": "lider",
+   "zone": "bosque",
+   "T": 75,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 37.8,
+   "turns": 4.8
+  },
+  {
+   "role": "lider",
+   "zone": "bosque",
+   "T": 95,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 43.8,
+   "turns": 4.8
+  },
+  {
+   "role": "lider",
+   "zone": "cueva",
+   "T": 60,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 37.8,
+   "turns": 6.3
+  },
+  {
+   "role": "lider",
+   "zone": "cueva",
+   "T": 75,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 43.8,
+   "turns": 5.8
+  },
+  {
+   "role": "lider",
+   "zone": "cueva",
+   "T": 95,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 50.8,
+   "turns": 5.9
+  },
+  {
+   "role": "lider",
+   "zone": "mansion",
+   "T": 60,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 42,
+   "turns": 6.6
+  },
+  {
+   "role": "lider",
+   "zone": "mansion",
+   "T": 75,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 48,
+   "turns": 6.1
+  },
+  {
+   "role": "lider",
+   "zone": "mansion",
+   "T": 95,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 57,
+   "turns": 6.4
+  },
+  {
+   "role": "lider",
+   "zone": "mar",
+   "T": 60,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 46.2,
+   "turns": 9.2
+  },
+  {
+   "role": "lider",
+   "zone": "mar",
+   "T": 75,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 53.2,
+   "turns": 8
+  },
+  {
+   "role": "lider",
+   "zone": "mar",
+   "T": 95,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 63.2,
+   "turns": 8
+  },
+  {
+   "role": "lider",
+   "zone": "volcan",
+   "T": 60,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 50,
+   "turns": 8.3
+  },
+  {
+   "role": "lider",
+   "zone": "volcan",
+   "T": 75,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 58,
+   "turns": 7.6
+  },
+  {
+   "role": "lider",
+   "zone": "volcan",
+   "T": 95,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 69,
+   "turns": 7.7
+  },
+  {
+   "role": "lider",
+   "zone": "cumbre",
+   "T": 60,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 53.5,
+   "turns": 10.7
+  },
+  {
+   "role": "lider",
+   "zone": "cumbre",
+   "T": 75,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 62.5,
+   "turns": 10.1
+  },
+  {
+   "role": "lider",
+   "zone": "cumbre",
+   "T": 95,
+   "n": 2000,
+   "wins": 2000,
+   "rate": 100,
+   "rivalLevel": 74.5,
+   "turns": 10
+  },
+  {
+   "role": "lider",
+   "zone": "desierto",
+   "T": 60,
+   "n": 2000,
+   "wins": 1848,
+   "rate": 92.4,
+   "rivalLevel": 57,
+   "turns": 13.2
+  },
+  {
+   "role": "lider",
+   "zone": "desierto",
+   "T": 75,
+   "n": 2000,
+   "wins": 1939,
+   "rate": 97,
+   "rivalLevel": 67,
+   "turns": 13.3
+  },
+  {
+   "role": "lider",
+   "zone": "desierto",
+   "T": 95,
+   "n": 2000,
+   "wins": 1984,
+   "rate": 99.2,
+   "rivalLevel": 80,
+   "turns": 11.3
+  },
+  {
+   "role": "lider",
+   "zone": "pantano",
+   "T": 60,
+   "n": 2000,
+   "wins": 1593,
+   "rate": 79.7,
+   "rivalLevel": 58.3,
+   "turns": 17
+  },
+  {
+   "role": "lider",
+   "zone": "pantano",
+   "T": 75,
+   "n": 2000,
+   "wins": 1875,
+   "rate": 93.8,
+   "rivalLevel": 69.3,
+   "turns": 15.7
+  },
+  {
+   "role": "lider",
+   "zone": "pantano",
+   "T": 95,
+   "n": 2000,
+   "wins": 1938,
+   "rate": 96.9,
+   "rivalLevel": 83.3,
+   "turns": 15.1
+  },
+  {
+   "role": "lider",
+   "zone": "central",
+   "T": 60,
+   "n": 2000,
+   "wins": 1396,
+   "rate": 69.8,
+   "rivalLevel": 60,
+   "turns": 14.8
+  },
+  {
+   "role": "lider",
+   "zone": "central",
+   "T": 75,
+   "n": 2000,
+   "wins": 1578,
+   "rate": 78.9,
+   "rivalLevel": 71.3,
+   "turns": 14.5
+  },
+  {
+   "role": "lider",
+   "zone": "central",
+   "T": 95,
+   "n": 2000,
+   "wins": 1639,
+   "rate": 82,
+   "rivalLevel": 87.3,
+   "turns": 14.5
+  },
+  {
+   "role": "lider",
+   "zone": "jardin",
+   "T": 60,
+   "n": 2000,
+   "wins": 1293,
+   "rate": 64.7,
+   "rivalLevel": 60,
+   "turns": 19.1
+  },
+  {
+   "role": "lider",
+   "zone": "jardin",
+   "T": 75,
+   "n": 2000,
+   "wins": 1479,
+   "rate": 74,
+   "rivalLevel": 73.3,
+   "turns": 19
+  },
+  {
+   "role": "lider",
+   "zone": "jardin",
+   "T": 95,
+   "n": 2000,
+   "wins": 1819,
+   "rate": 91,
+   "rivalLevel": 89.3,
+   "turns": 19.2
+  },
+  {
+   "role": "lider",
+   "zone": "coliseo",
+   "T": 60,
+   "n": 2000,
+   "wins": 1657,
+   "rate": 82.9,
+   "rivalLevel": 60.8,
+   "turns": 13.9
+  },
+  {
+   "role": "lider",
+   "zone": "coliseo",
+   "T": 75,
+   "n": 2000,
+   "wins": 1758,
+   "rate": 87.9,
+   "rivalLevel": 74.2,
+   "turns": 14
+  },
+  {
+   "role": "lider",
+   "zone": "coliseo",
+   "T": 95,
+   "n": 2000,
+   "wins": 1655,
+   "rate": 82.8,
+   "rivalLevel": 92.3,
+   "turns": 14.7
+  },
+  {
+   "role": "lider",
+   "zone": "cielo",
+   "T": 60,
+   "n": 2000,
+   "wins": 823,
+   "rate": 41.2,
+   "rivalLevel": 61,
+   "turns": 16.1
+  },
+  {
+   "role": "lider",
+   "zone": "cielo",
+   "T": 75,
+   "n": 2000,
+   "wins": 831,
+   "rate": 41.6,
+   "rivalLevel": 75.3,
+   "turns": 14.9
+  },
+  {
+   "role": "lider",
+   "zone": "cielo",
+   "T": 95,
+   "n": 2000,
+   "wins": 881,
+   "rate": 44.1,
+   "rivalLevel": 94.5,
+   "turns": 15.3
+  },
+  {
+   "role": "lider",
+   "zone": "abismo",
+   "T": 60,
+   "n": 2000,
+   "wins": 1478,
+   "rate": 73.9,
+   "rivalLevel": 61,
+   "turns": 19.2
+  },
+  {
+   "role": "lider",
+   "zone": "abismo",
+   "T": 75,
+   "n": 2000,
+   "wins": 1438,
+   "rate": 71.9,
+   "rivalLevel": 76,
+   "turns": 18.8
+  },
+  {
+   "role": "lider",
+   "zone": "abismo",
+   "T": 95,
+   "n": 2000,
+   "wins": 1336,
+   "rate": 66.8,
+   "rivalLevel": 96,
+   "turns": 19.2
+  },
+  {
+   "role": "lider",
+   "zone": "isla",
+   "T": 60,
+   "n": 2000,
+   "wins": 1369,
+   "rate": 68.5,
+   "rivalLevel": 59.2,
+   "turns": 15.7
+  },
+  {
+   "role": "lider",
+   "zone": "isla",
+   "T": 75,
+   "n": 2000,
+   "wins": 1473,
+   "rate": 73.7,
+   "rivalLevel": 72.5,
+   "turns": 15.7
+  },
+  {
+   "role": "lider",
+   "zone": "isla",
+   "T": 95,
+   "n": 2000,
+   "wins": 1596,
+   "rate": 79.8,
+   "rivalLevel": 88.7,
+   "turns": 15.4
+  },
+  {
+   "role": "liga",
+   "zone": "selene",
+   "T": 60,
+   "n": 2000,
+   "wins": 982,
+   "rate": 49.1,
+   "rivalLevel": 59.5,
+   "turns": 20.3
+  },
+  {
+   "role": "liga",
+   "zone": "selene",
+   "T": 75,
+   "n": 2000,
+   "wins": 1157,
+   "rate": 57.9,
+   "rivalLevel": 74.5,
+   "turns": 20.1
+  },
+  {
+   "role": "liga",
+   "zone": "selene",
+   "T": 95,
+   "n": 2000,
+   "wins": 1058,
+   "rate": 52.9,
+   "rivalLevel": 94.5,
+   "turns": 19.9
+  },
+  {
+   "role": "liga",
+   "zone": "brunilda",
+   "T": 60,
+   "n": 2000,
+   "wins": 1074,
+   "rate": 53.7,
+   "rivalLevel": 59.5,
+   "turns": 16.4
+  },
+  {
+   "role": "liga",
+   "zone": "brunilda",
+   "T": 75,
+   "n": 2000,
+   "wins": 1037,
+   "rate": 51.9,
+   "rivalLevel": 74.5,
+   "turns": 15.7
+  },
+  {
+   "role": "liga",
+   "zone": "brunilda",
+   "T": 95,
+   "n": 2000,
+   "wins": 846,
+   "rate": 42.3,
+   "rivalLevel": 94.5,
+   "turns": 15.8
+  },
+  {
+   "role": "liga",
+   "zone": "ambar",
+   "T": 60,
+   "n": 2000,
+   "wins": 907,
+   "rate": 45.4,
+   "rivalLevel": 59.5,
+   "turns": 16.7
+  },
+  {
+   "role": "liga",
+   "zone": "ambar",
+   "T": 75,
+   "n": 2000,
+   "wins": 933,
+   "rate": 46.7,
+   "rivalLevel": 74.5,
+   "turns": 16.4
+  },
+  {
+   "role": "liga",
+   "zone": "ambar",
+   "T": 95,
+   "n": 2000,
+   "wins": 788,
+   "rate": 39.4,
+   "rivalLevel": 94.5,
+   "turns": 16.5
+  },
+  {
+   "role": "liga",
+   "zone": "eolo",
+   "T": 60,
+   "n": 2000,
+   "wins": 1039,
+   "rate": 52,
+   "rivalLevel": 59.5,
+   "turns": 20.2
+  },
+  {
+   "role": "liga",
+   "zone": "eolo",
+   "T": 75,
+   "n": 2000,
+   "wins": 1130,
+   "rate": 56.5,
+   "rivalLevel": 74.5,
+   "turns": 19.9
+  },
+  {
+   "role": "liga",
+   "zone": "eolo",
+   "T": 95,
+   "n": 2000,
+   "wins": 875,
+   "rate": 43.8,
+   "rivalLevel": 94.5,
+   "turns": 21.2
+  },
+  {
+   "role": "liga",
+   "zone": "zenit",
+   "T": 60,
+   "n": 2000,
+   "wins": 463,
+   "rate": 23.2,
+   "rivalLevel": 60.3,
+   "turns": 17.6
+  },
+  {
+   "role": "liga",
+   "zone": "zenit",
+   "T": 75,
+   "n": 2000,
+   "wins": 424,
+   "rate": 21.2,
+   "rivalLevel": 75.3,
+   "turns": 17.8
+  },
+  {
+   "role": "liga",
+   "zone": "zenit",
+   "T": 95,
+   "n": 2000,
+   "wins": 449,
+   "rate": 22.5,
+   "rivalLevel": 95.3,
+   "turns": 17.9
+  }
+ ]
+}

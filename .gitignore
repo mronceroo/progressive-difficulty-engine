@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+*.tsbuildinfo
+.vite
+.env
+.env.*
+
+# salidas de las simulaciones (SIM_OUT, SIM_REPORT, SIM_ABILITIES)
+celda.json
+sim-out/
+informe*.md

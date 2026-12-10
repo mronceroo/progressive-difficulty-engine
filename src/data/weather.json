@@ -1,0 +1,297 @@
+{
+ "clear": {
+  "mult": {},
+  "boost": {},
+  "weight": 40,
+  "minutes": [
+   4,
+   8
+  ],
+  "affinity": {}
+ },
+ "sun": {
+  "mult": {
+   "fire": 1.5,
+   "water": 0.5
+  },
+  "boost": {
+   "fire": 1.5,
+   "grass": 1.3,
+   "bug": 1.3,
+   "fairy": 1.3
+  },
+  "weight": 14,
+  "minutes": [
+   3,
+   6
+  ],
+  "affinity": {
+   "bosque": 0.8,
+   "cueva": 0.4,
+   "volcan": 1.8,
+   "cumbre": 0.5,
+   "desierto": 2,
+   "jardin": 1.5,
+   "cielo": 1.3,
+   "coliseo": 1.5,
+   "pantano": 0.4,
+   "abismo": 0.3,
+   "trigal": 1.3,
+   "costa": 1.4,
+   "oasis": 1.4,
+   "calzada": 1.4
+  }
+ },
+ "rain": {
+  "mult": {
+   "water": 1.5,
+   "fire": 0.5
+  },
+  "boost": {
+   "water": 2,
+   "electric": 1.3,
+   "ground": 1.2
+  },
+  "weight": 12,
+  "minutes": [
+   2,
+   5
+  ],
+  "affinity": {
+   "cueva": 0.5,
+   "mar": 1.8,
+   "volcan": 0.4,
+   "pantano": 2,
+   "jardin": 1.3,
+   "abismo": 1.8,
+   "desierto": 0.15,
+   "cielo": 0.6,
+   "ribera": 1.6,
+   "costa": 1.3,
+   "oasis": 1.2,
+   "orilla": 1.5
+  }
+ },
+ "storm": {
+  "mult": {
+   "water": 1.5,
+   "electric": 1.5,
+   "fire": 0.5
+  },
+  "boost": {
+   "electric": 2.5,
+   "flying": 1.3,
+   "ghost": 1.5,
+   "dragon": 1.3
+  },
+  "weight": 5,
+  "minutes": [
+   1,
+   3
+  ],
+  "affinity": {
+   "mar": 1.6,
+   "central": 3,
+   "cielo": 1.8,
+   "abismo": 1.6,
+   "pantano": 1.2,
+   "desierto": 0.3,
+   "costa": 1.5,
+   "via": 1.8,
+   "orilla": 2.5
+  }
+ },
+ "sandstorm": {
+  "mult": {
+   "ground": 1.5,
+   "rock": 1.2,
+   "steel": 1.2
+  },
+  "boost": {
+   "ground": 2,
+   "rock": 1.6,
+   "steel": 1.3
+  },
+  "weight": 5,
+  "minutes": [
+   2,
+   4
+  ],
+  "affinity": {
+   "cueva": 2.5,
+   "mar": 0.2,
+   "volcan": 2,
+   "cumbre": 0.1,
+   "desierto": 4,
+   "coliseo": 1.3,
+   "pantano": 0.2,
+   "jardin": 0.2,
+   "abismo": 0.2,
+   "tunel": 2,
+   "estepa": 2,
+   "calzada": 1.2
+  }
+ },
+ "overcast": {
+  "mult": {
+   "grass": 1.2,
+   "water": 1.2
+  },
+  "boost": {
+   "grass": 1.4,
+   "water": 1.3,
+   "bug": 1.2
+  },
+  "weight": 9,
+  "minutes": [
+   3,
+   6
+  ],
+  "affinity": {
+   "pradera": 1.3,
+   "bosque": 1.8,
+   "pantano": 1.8,
+   "jardin": 1.2,
+   "cielo": 1.4,
+   "central": 1.3,
+   "trigal": 1.3,
+   "via": 1.5
+  }
+ },
+ "fog": {
+  "mult": {
+   "ghost": 1.5
+  },
+  "boost": {
+   "ghost": 2,
+   "poison": 1.3,
+   "dark": 1.3,
+   "psychic": 1.2
+  },
+  "weight": 5,
+  "minutes": [
+   2,
+   5
+  ],
+  "affinity": {
+   "bosque": 1.6,
+   "cueva": 1.4,
+   "mansion": 4,
+   "pantano": 3,
+   "abismo": 1.5,
+   "jardin": 1.2,
+   "desierto": 0.2,
+   "cielo": 0.4,
+   "ribera": 1.3,
+   "tunel": 1.4,
+   "cementerio": 3.5,
+   "luciernagas": 1.2
+  }
+ },
+ "snow": {
+  "mult": {
+   "ice": 1.5,
+   "fire": 0.75
+  },
+  "boost": {
+   "ice": 3
+  },
+  "weight": 5,
+  "minutes": [
+   2,
+   5
+  ],
+  "affinity": {
+   "volcan": 0.1,
+   "cumbre": 4,
+   "desierto": 0.05,
+   "pantano": 0.2,
+   "central": 0.5,
+   "cielo": 0.8,
+   "paso": 2,
+   "estepa": 0.8
+  }
+ },
+ "cyclone": {
+  "mult": {
+   "flying": 1.5,
+   "dragon": 1.5,
+   "ground": 0.75
+  },
+  "boost": {
+   "flying": 2,
+   "dragon": 1.6,
+   "water": 1.2
+  },
+  "weight": 3,
+  "minutes": [
+   1,
+   3
+  ],
+  "affinity": {
+   "pradera": 0.5,
+   "mar": 2.5,
+   "cumbre": 2,
+   "cielo": 3,
+   "abismo": 1.5,
+   "desierto": 0.6,
+   "central": 0.8,
+   "paso": 1.5,
+   "estepa": 1.5,
+   "mirador": 2,
+   "orilla": 2
+  }
+ },
+ "aurora": {
+  "mult": {
+   "psychic": 1.4,
+   "fairy": 1.4
+  },
+  "boost": {
+   "psychic": 2,
+   "fairy": 2,
+   "ice": 1.5
+  },
+  "weight": 1.5,
+  "minutes": [
+   1,
+   2
+  ],
+  "affinity": {
+   "mansion": 0.5,
+   "cumbre": 4,
+   "jardin": 2.5,
+   "cielo": 2,
+   "central": 1.5,
+   "desierto": 0.4,
+   "coliseo": 0.5,
+   "luciernagas": 2,
+   "mirador": 1.4
+  }
+ },
+ "eclipse": {
+  "mult": {
+   "dark": 1.5,
+   "ghost": 1.2,
+   "fairy": 0.75
+  },
+  "boost": {
+   "dark": 2.5,
+   "ghost": 2,
+   "poison": 1.2
+  },
+  "weight": 1.5,
+  "minutes": [
+   1,
+   2
+  ],
+  "affinity": {
+   "mansion": 3,
+   "abismo": 2.5,
+   "desierto": 1.2,
+   "coliseo": 1.2,
+   "jardin": 0.4,
+   "cementerio": 2.5
+  }
+ }
+}
